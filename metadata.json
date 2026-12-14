@@ -1,0 +1,6 @@
+{
+  "name": "W.Code AI Terminal Studio",
+  "description": "Trilingual (Uzbek, Russian, English) integrated W.Code IDE, AI 3D Website Architect & Tutor, and Termux/Kali Linux Terminal with 1,000+ commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
